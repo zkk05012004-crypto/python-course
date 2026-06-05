@@ -1,0 +1,6 @@
+name = input("Как тебя зовут?")
+print("Привет,", name)
+num1 = int(input("Сколько тебе лет?"))
+num2 = 2026
+summa = num2 - num1
+print(f"{name}, ты {summa} года рождения!")
